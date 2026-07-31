@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-vulkan",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.1.0.jar",
+          "url": "prism-rhi-backend-vulkan-0.1.0.jar",
+          "size": 95049,
+          "sha512": "658ac7218c80d5522426fd6cff1c4a4a4b71da218435ac5e89ab21d4b69b77b2d87043ed40b625a08aed44a047de38e964bfc7ee86e8ba69d2c6f0a8897bec25",
+          "sha256": "834fec84dc55b5e97e41a28fecd53927bbfeb24453e8e0987dafc48a6355d2c8",
+          "sha1": "7aa192374043b968b37c94cdf0ce4eb7ec8cceed",
+          "md5": "af33a699d39c031b60a500129379d281"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vulkan"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vma"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vma",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-vma",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.1.0.jar",
+          "url": "prism-rhi-backend-vulkan-0.1.0.jar",
+          "size": 95049,
+          "sha512": "658ac7218c80d5522426fd6cff1c4a4a4b71da218435ac5e89ab21d4b69b77b2d87043ed40b625a08aed44a047de38e964bfc7ee86e8ba69d2c6f0a8897bec25",
+          "sha256": "834fec84dc55b5e97e41a28fecd53927bbfeb24453e8e0987dafc48a6355d2c8",
+          "sha1": "7aa192374043b968b37c94cdf0ce4eb7ec8cceed",
+          "md5": "af33a699d39c031b60a500129379d281"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.1.0-sources.jar",
+          "url": "prism-rhi-backend-vulkan-0.1.0-sources.jar",
+          "size": 34344,
+          "sha512": "3b860f441af11a2e4ca7b2a4b9a2ee9b36f6e981a6f7c2a196bf87eb941ceef4678b0885f0ae478d2810368a98c255910ae9cc4f4b9d5156f753e8a4f4176596",
+          "sha256": "14da9c375a6b6bb665a86a03479a0a7ad93808cc32667fb5eef90741f23c2f91",
+          "sha1": "db6fb7b269279901fdd6b788b45c13fb590f02a4",
+          "md5": "55c80b8e9e719ae84a4aa915fc8802fd"
+        }
+      ]
+    }
+  ]
+}
