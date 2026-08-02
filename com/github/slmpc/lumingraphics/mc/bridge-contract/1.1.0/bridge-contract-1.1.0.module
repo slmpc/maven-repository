@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics.mc",
+    "module": "bridge-contract",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "bridge-contract-1.1.0.jar",
+          "url": "bridge-contract-1.1.0.jar",
+          "size": 40877,
+          "sha512": "444596f80f84d506a348e1039ae3b1f3b4ffbb7d6744c08299d57478462e6a00d4493111ad56297cf0f6a6a808af647262b6c0f3130febeec57a27a7ad523d6f",
+          "sha256": "df7456fb8919424aecae0c5c01b2e6702b8113e92bc3f4c756f8c301b08f07e9",
+          "sha1": "7ed8680bcf08356bf4229c6f9b39cc48412f7570",
+          "md5": "bcb0bf54342cbc90b4e8ad90fe5ccd87"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "bridge-contract-1.1.0.jar",
+          "url": "bridge-contract-1.1.0.jar",
+          "size": 40877,
+          "sha512": "444596f80f84d506a348e1039ae3b1f3b4ffbb7d6744c08299d57478462e6a00d4493111ad56297cf0f6a6a808af647262b6c0f3130febeec57a27a7ad523d6f",
+          "sha256": "df7456fb8919424aecae0c5c01b2e6702b8113e92bc3f4c756f8c301b08f07e9",
+          "sha1": "7ed8680bcf08356bf4229c6f9b39cc48412f7570",
+          "md5": "bcb0bf54342cbc90b4e8ad90fe5ccd87"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "bridge-contract-1.1.0-sources.jar",
+          "url": "bridge-contract-1.1.0-sources.jar",
+          "size": 21768,
+          "sha512": "87f2968feb1714eba37f513fc64445e232060493244cb0121a51a7f621656a70c75997da9c05788303bec502b0dd0ac8aaf76a6d1d9f48711627485d6f4edb6c",
+          "sha256": "be86fe0a907d5913e0d95ddb8dec6657803b72aa777aa3761778d20ab1ccc4d3",
+          "sha1": "b9484de8b0bf7f909cfde3a54ededf99bcffeeb5",
+          "md5": "c001713de9cb55ae1af1690144457827"
+        }
+      ]
+    }
+  ]
+}

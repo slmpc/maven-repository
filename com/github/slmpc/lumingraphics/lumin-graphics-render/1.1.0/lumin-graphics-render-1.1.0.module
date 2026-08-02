@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics",
+    "module": "lumin-graphics-render",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-render-1.1.0.jar",
+          "url": "lumin-graphics-render-1.1.0.jar",
+          "size": 307544,
+          "sha512": "5c48b177843d7dbd05fe6377512f887f135933fd2b8e25e2263c63d63c1877bcb14d48b302ed61242d43bb2cd85afd463a5b5106e04c7ffb1d5ef00443c831f1",
+          "sha256": "c6b2fda9418737f904ac39cb1dfb287c2cd98dbb36350f6ed26ce3a81ac936c4",
+          "sha1": "e0090cf1ee54c7c1d2d2dbd824a57d1f6bb1eff0",
+          "md5": "150f98754691ea5ca9b92d4aab86c8d0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-render-1.1.0.jar",
+          "url": "lumin-graphics-render-1.1.0.jar",
+          "size": 307544,
+          "sha512": "5c48b177843d7dbd05fe6377512f887f135933fd2b8e25e2263c63d63c1877bcb14d48b302ed61242d43bb2cd85afd463a5b5106e04c7ffb1d5ef00443c831f1",
+          "sha256": "c6b2fda9418737f904ac39cb1dfb287c2cd98dbb36350f6ed26ce3a81ac936c4",
+          "sha1": "e0090cf1ee54c7c1d2d2dbd824a57d1f6bb1eff0",
+          "md5": "150f98754691ea5ca9b92d4aab86c8d0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-render-1.1.0-sources.jar",
+          "url": "lumin-graphics-render-1.1.0-sources.jar",
+          "size": 222932,
+          "sha512": "8a4f61e4aeef3aca4f9327a6cd63208fa6f2bce0a7c808caa84317d989ef08dfa562d7ca37b74253fc3e81bae3e5401deefec9cde3f4b7f5fc473d6dc606c150",
+          "sha256": "efada4e5d8afd010992ebeee6b9b68a7173d29e981a61894745b8cb3c356f8c9",
+          "sha1": "bee8f67c9f7e75070ad894ec35c7d2030d87329d",
+          "md5": "d65b903738da31b30af7c34aed2511f4"
+        }
+      ]
+    }
+  ]
+}
