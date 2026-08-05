@@ -76,11 +76,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0.jar",
           "url": "mc-26.1.2-common-1.1.0.jar",
-          "size": 155615,
-          "sha512": "693289bfdf4d2736d44e334f1a6d4d008cc4ff8cdb5affd8bd1a83795b17db545ead421a810c685c83be369ee57b0e78b6c099fd7b0a93f3b2aedda7eb5d0869",
-          "sha256": "80f4595fc39e3c25280563570e85283dbeb5ae5164cac56950fc53ebb0767bd0",
-          "sha1": "673b8a9512b22f20395a42b23daaacd8d1714f55",
-          "md5": "aa70b5421bbf29598d9efc1ba50906eb"
+          "size": 155540,
+          "sha512": "12ed2c569ca46eb0b9acd0eaf7bee0979759b41f2c57163e8bfe3dc6c2e1db239ae11e62f97b63253106d18ab175a4ec61e4a1c910cf9cc48f4687a6d95a51ed",
+          "sha256": "905d15233ea2bf38f53af5763f9ee606b2aeebb721da2192a2df0cf80837869a",
+          "sha1": "034e82fbba28e05c04dde50303f43c1b0904f793",
+          "md5": "f25993103d81ca7749ad6b48dae3e9e3"
         }
       ]
     },
@@ -160,11 +160,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0.jar",
           "url": "mc-26.1.2-common-1.1.0.jar",
-          "size": 155615,
-          "sha512": "693289bfdf4d2736d44e334f1a6d4d008cc4ff8cdb5affd8bd1a83795b17db545ead421a810c685c83be369ee57b0e78b6c099fd7b0a93f3b2aedda7eb5d0869",
-          "sha256": "80f4595fc39e3c25280563570e85283dbeb5ae5164cac56950fc53ebb0767bd0",
-          "sha1": "673b8a9512b22f20395a42b23daaacd8d1714f55",
-          "md5": "aa70b5421bbf29598d9efc1ba50906eb"
+          "size": 155540,
+          "sha512": "12ed2c569ca46eb0b9acd0eaf7bee0979759b41f2c57163e8bfe3dc6c2e1db239ae11e62f97b63253106d18ab175a4ec61e4a1c910cf9cc48f4687a6d95a51ed",
+          "sha256": "905d15233ea2bf38f53af5763f9ee606b2aeebb721da2192a2df0cf80837869a",
+          "sha1": "034e82fbba28e05c04dde50303f43c1b0904f793",
+          "md5": "f25993103d81ca7749ad6b48dae3e9e3"
         }
       ]
     },
@@ -180,11 +180,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0-sources.jar",
           "url": "mc-26.1.2-common-1.1.0-sources.jar",
-          "size": 59868,
-          "sha512": "f9c2060e71d4edc9dc47ea36e33eb4053c08dbb0083035065cb418ab22ef7c89b5af4948e10b4b6c26c335e0598a70db3352203462bc4e18f3b6fde7b4cadbd2",
-          "sha256": "b6c375ef7cfcf584bccfceb1b6a5bfb04c9b10d3d89dc01303b060cf9e1581ad",
-          "sha1": "edb8cd884fe78dca786186c167fc92b3baa051b9",
-          "md5": "389fb36eda2c43d507a9eb44fe8afd5f"
+          "size": 59842,
+          "sha512": "835fe56fbfcc6bb6ae032724083fe6a21651621dcc6f9c5d71d354c2caff279bfca9b32288841e5ca871ee5370e7d02e5dd4ac04cfc46dd3a791b1d8f41e83b6",
+          "sha256": "34a6c31c61cd0d10137b10be3a62aa9a676cd363ec634a158f7d20afda337431",
+          "sha1": "3353dcae0a7131b36c71d580f5ba1cbf21b5bba7",
+          "md5": "3851da4eeedc2fbd4f425ffd6466014c"
         }
       ]
     }
