@@ -36,11 +36,11 @@
         {
           "name": "lumin-graphics-render-1.1.0.jar",
           "url": "lumin-graphics-render-1.1.0.jar",
-          "size": 307544,
-          "sha512": "5c48b177843d7dbd05fe6377512f887f135933fd2b8e25e2263c63d63c1877bcb14d48b302ed61242d43bb2cd85afd463a5b5106e04c7ffb1d5ef00443c831f1",
-          "sha256": "c6b2fda9418737f904ac39cb1dfb287c2cd98dbb36350f6ed26ce3a81ac936c4",
-          "sha1": "e0090cf1ee54c7c1d2d2dbd824a57d1f6bb1eff0",
-          "md5": "150f98754691ea5ca9b92d4aab86c8d0"
+          "size": 301146,
+          "sha512": "af5454fe6289bbdb02dcfddd4ce3820b671442306ca168b756f3d09348f2a4779c8982682b1f7d00b10689da23d722d60d9c8b0899f844e82385b92774d953c1",
+          "sha256": "d5de328ae7ed9a0dd10cd20d700b60579097bc4ed2028af5f5b2959cdd390c69",
+          "sha1": "f40918757977cbc17c1cf3a29ce40fa02b4a30bb",
+          "md5": "ac2ba9721f3ee3b269af05f3f622c612"
         }
       ]
     },
@@ -66,11 +66,11 @@
         {
           "name": "lumin-graphics-render-1.1.0.jar",
           "url": "lumin-graphics-render-1.1.0.jar",
-          "size": 307544,
-          "sha512": "5c48b177843d7dbd05fe6377512f887f135933fd2b8e25e2263c63d63c1877bcb14d48b302ed61242d43bb2cd85afd463a5b5106e04c7ffb1d5ef00443c831f1",
-          "sha256": "c6b2fda9418737f904ac39cb1dfb287c2cd98dbb36350f6ed26ce3a81ac936c4",
-          "sha1": "e0090cf1ee54c7c1d2d2dbd824a57d1f6bb1eff0",
-          "md5": "150f98754691ea5ca9b92d4aab86c8d0"
+          "size": 301146,
+          "sha512": "af5454fe6289bbdb02dcfddd4ce3820b671442306ca168b756f3d09348f2a4779c8982682b1f7d00b10689da23d722d60d9c8b0899f844e82385b92774d953c1",
+          "sha256": "d5de328ae7ed9a0dd10cd20d700b60579097bc4ed2028af5f5b2959cdd390c69",
+          "sha1": "f40918757977cbc17c1cf3a29ce40fa02b4a30bb",
+          "md5": "ac2ba9721f3ee3b269af05f3f622c612"
         }
       ]
     },
@@ -86,11 +86,11 @@
         {
           "name": "lumin-graphics-render-1.1.0-sources.jar",
           "url": "lumin-graphics-render-1.1.0-sources.jar",
-          "size": 222932,
-          "sha512": "8a4f61e4aeef3aca4f9327a6cd63208fa6f2bce0a7c808caa84317d989ef08dfa562d7ca37b74253fc3e81bae3e5401deefec9cde3f4b7f5fc473d6dc606c150",
-          "sha256": "efada4e5d8afd010992ebeee6b9b68a7173d29e981a61894745b8cb3c356f8c9",
-          "sha1": "bee8f67c9f7e75070ad894ec35c7d2030d87329d",
-          "md5": "d65b903738da31b30af7c34aed2511f4"
+          "size": 222596,
+          "sha512": "d8f617f3eed94fb4e78d03c421f593e69543ebeef68d2df14644b5270a1546b0d3fbd22c02562b981131ff3c63cde41f999b84896ede5c98bcc3de530b78f1fd",
+          "sha256": "2b1144a208ff38b39d13580e3b1998a5f0468bf73f9ff5d356d179291930c9da",
+          "sha1": "6a42eec06aa9c3b14416f1177babf5ee0c7382b3",
+          "md5": "faeb5e7946c8860d39410c2313f841ae"
         }
       ]
     }
