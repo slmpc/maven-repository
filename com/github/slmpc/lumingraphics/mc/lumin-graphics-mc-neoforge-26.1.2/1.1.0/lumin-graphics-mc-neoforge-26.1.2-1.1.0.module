@@ -27,11 +27,11 @@
         {
           "name": "lumin-graphics-mc-neoforge-26.1.2-1.1.0.jar",
           "url": "lumin-graphics-mc-neoforge-26.1.2-1.1.0.jar",
-          "size": 1094652,
-          "sha512": "7dcdb71fbd3bc2dc189ea6295344a6a571633b93bfc86138dfccc1ae7fcf172e6125c6a2db4d18899038b7ee7727ebde933f9103e107fbbded85b6e64dbe7a96",
-          "sha256": "c8518d1508f96304bce048d63ef06c9dcfb8180318355119821c93252ce8715d",
-          "sha1": "2b4b1bef797d1c9cad4377f7b3d26133567af8a5",
-          "md5": "548947b67d276d2ae007bccbde0ce27c"
+          "size": 1105049,
+          "sha512": "ddb6a1ac752c5334937add0173de304d88415ec0fe528d7c0e4c81742cbdbd0c4210e7fd97a69dfa3c69613ac8c297a13ea7eca25a0d576b9fdc371d4472a03a",
+          "sha256": "4201bb46d33aea629db261ab10a544e1bcf5a36d2097f33ac1a316acd243be75",
+          "sha1": "a741e6a266141bed7d17dbd638483b7fbad8c603",
+          "md5": "d4bb167e75447fb40ccc6136478225e8"
         }
       ]
     },
@@ -48,11 +48,11 @@
         {
           "name": "lumin-graphics-mc-neoforge-26.1.2-1.1.0.jar",
           "url": "lumin-graphics-mc-neoforge-26.1.2-1.1.0.jar",
-          "size": 1094652,
-          "sha512": "7dcdb71fbd3bc2dc189ea6295344a6a571633b93bfc86138dfccc1ae7fcf172e6125c6a2db4d18899038b7ee7727ebde933f9103e107fbbded85b6e64dbe7a96",
-          "sha256": "c8518d1508f96304bce048d63ef06c9dcfb8180318355119821c93252ce8715d",
-          "sha1": "2b4b1bef797d1c9cad4377f7b3d26133567af8a5",
-          "md5": "548947b67d276d2ae007bccbde0ce27c"
+          "size": 1105049,
+          "sha512": "ddb6a1ac752c5334937add0173de304d88415ec0fe528d7c0e4c81742cbdbd0c4210e7fd97a69dfa3c69613ac8c297a13ea7eca25a0d576b9fdc371d4472a03a",
+          "sha256": "4201bb46d33aea629db261ab10a544e1bcf5a36d2097f33ac1a316acd243be75",
+          "sha1": "a741e6a266141bed7d17dbd638483b7fbad8c603",
+          "md5": "d4bb167e75447fb40ccc6136478225e8"
         }
       ]
     },

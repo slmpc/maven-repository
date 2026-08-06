@@ -76,11 +76,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0.jar",
           "url": "mc-26.1.2-common-1.1.0.jar",
-          "size": 155540,
-          "sha512": "12ed2c569ca46eb0b9acd0eaf7bee0979759b41f2c57163e8bfe3dc6c2e1db239ae11e62f97b63253106d18ab175a4ec61e4a1c910cf9cc48f4687a6d95a51ed",
-          "sha256": "905d15233ea2bf38f53af5763f9ee606b2aeebb721da2192a2df0cf80837869a",
-          "sha1": "034e82fbba28e05c04dde50303f43c1b0904f793",
-          "md5": "f25993103d81ca7749ad6b48dae3e9e3"
+          "size": 158435,
+          "sha512": "8ef9a0c7e4fa32b28883c25ede0fd556b38638ba51f5c96d3daa1623e59f5ca47f91ad9c8939d41afee67eef1bb58cc09f371724b5b84ce74498085e078665e7",
+          "sha256": "304fd7449d3a08559f069ac619fcf91bfe647086620ad1f145b041afffba1bbc",
+          "sha1": "f56d20c108bb61380b5c58ad7f9f456a028f8056",
+          "md5": "9ef1fa04c33d121e26fc08271a2961a7"
         }
       ]
     },
@@ -103,7 +103,7 @@
         },
         {
           "group": "com.github.slmpc.prismrhi",
-          "module": "prism-rhi-backend-opengl-dsa",
+          "module": "prism-rhi-backend-opengl46",
           "version": {
             "requires": "0.1.1-SNAPSHOT"
           }
@@ -160,11 +160,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0.jar",
           "url": "mc-26.1.2-common-1.1.0.jar",
-          "size": 155540,
-          "sha512": "12ed2c569ca46eb0b9acd0eaf7bee0979759b41f2c57163e8bfe3dc6c2e1db239ae11e62f97b63253106d18ab175a4ec61e4a1c910cf9cc48f4687a6d95a51ed",
-          "sha256": "905d15233ea2bf38f53af5763f9ee606b2aeebb721da2192a2df0cf80837869a",
-          "sha1": "034e82fbba28e05c04dde50303f43c1b0904f793",
-          "md5": "f25993103d81ca7749ad6b48dae3e9e3"
+          "size": 158435,
+          "sha512": "8ef9a0c7e4fa32b28883c25ede0fd556b38638ba51f5c96d3daa1623e59f5ca47f91ad9c8939d41afee67eef1bb58cc09f371724b5b84ce74498085e078665e7",
+          "sha256": "304fd7449d3a08559f069ac619fcf91bfe647086620ad1f145b041afffba1bbc",
+          "sha1": "f56d20c108bb61380b5c58ad7f9f456a028f8056",
+          "md5": "9ef1fa04c33d121e26fc08271a2961a7"
         }
       ]
     },
@@ -180,11 +180,11 @@
         {
           "name": "mc-26.1.2-common-1.1.0-sources.jar",
           "url": "mc-26.1.2-common-1.1.0-sources.jar",
-          "size": 59842,
-          "sha512": "835fe56fbfcc6bb6ae032724083fe6a21651621dcc6f9c5d71d354c2caff279bfca9b32288841e5ca871ee5370e7d02e5dd4ac04cfc46dd3a791b1d8f41e83b6",
-          "sha256": "34a6c31c61cd0d10137b10be3a62aa9a676cd363ec634a158f7d20afda337431",
-          "sha1": "3353dcae0a7131b36c71d580f5ba1cbf21b5bba7",
-          "md5": "3851da4eeedc2fbd4f425ffd6466014c"
+          "size": 61478,
+          "sha512": "7d8415f916e8745ffb4af74dcaabb33496cc4e1f2f4bd6b0bdd0ca6a8240309ebe97d616987ce603b33d2599424824645efabe922ddd52303f8d95c4763e18a1",
+          "sha256": "45f80c1f995ffefd167aedb10d79851687f0b5c4cb1c62fa4b702cd76dd7ce6b",
+          "sha1": "e986f36683a5d01ecbffa3973715606baa4ae753",
+          "md5": "97e07aa3df2c1d8d2fe160926e47e256"
         }
       ]
     }

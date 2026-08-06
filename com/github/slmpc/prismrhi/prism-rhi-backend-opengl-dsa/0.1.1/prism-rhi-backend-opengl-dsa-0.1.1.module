@@ -1,0 +1,141 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-opengl-dsa",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1.jar",
+          "size": 64245,
+          "sha512": "fc52e21a30a1615903e6f27c42a2234f1e447714c294cb286e81f633a0cb3cbd165b5a9350cf71f2d9f531e3161813e18bc2ad5f6825e132ae3c5f8d923f1d58",
+          "sha256": "5c39a331cbabbf86aef42d58f9eb8d7e46bfd87ed23c874a8278a07f5d913e55",
+          "sha1": "c9106f44a9ea30307299bcccd0f68f2936dea472",
+          "md5": "7435e0882fafbad39b71437e8ba2819e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.1.1"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-opengl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1.jar",
+          "size": 64245,
+          "sha512": "fc52e21a30a1615903e6f27c42a2234f1e447714c294cb286e81f633a0cb3cbd165b5a9350cf71f2d9f531e3161813e18bc2ad5f6825e132ae3c5f8d923f1d58",
+          "sha256": "5c39a331cbabbf86aef42d58f9eb8d7e46bfd87ed23c874a8278a07f5d913e55",
+          "sha1": "c9106f44a9ea30307299bcccd0f68f2936dea472",
+          "md5": "7435e0882fafbad39b71437e8ba2819e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1-sources.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1-sources.jar",
+          "size": 22878,
+          "sha512": "0494b970bd9529d2cb3bba58be16be9d3458afae7e902925f559baa153a9553066acd1de93d0e7251ff23ffa0b011e341633752f222eff2f02fc03763f192522",
+          "sha256": "98deb545b9319d3756513ab979a4339ab748008fe04ac620fd80fdfb01fdcc56",
+          "sha1": "e2b1bca9bbc752f79449159bd7bb47bf877476d3",
+          "md5": "616160c70fe810c9aedc227b5ccdb74b"
+        }
+      ]
+    }
+  ]
+}

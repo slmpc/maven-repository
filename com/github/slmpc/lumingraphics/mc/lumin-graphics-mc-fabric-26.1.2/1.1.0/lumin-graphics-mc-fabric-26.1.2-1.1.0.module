@@ -27,11 +27,11 @@
         {
           "name": "lumin-graphics-mc-fabric-26.1.2-1.1.0.jar",
           "url": "lumin-graphics-mc-fabric-26.1.2-1.1.0.jar",
-          "size": 1120571,
-          "sha512": "f8b636b620a8886febc5fdb9e9da85151f6f58d030871ff2360b4f0e026ea0d44f9dfbded273257d0641adf9e6822c9381250c3d6cfc142d9cb9a4cc745d0272",
-          "sha256": "eff0107abe3eb065bc9a785b25379c61a8ce95e5d9656ca574496ab36b97cfdb",
-          "sha1": "5e21b1a9c12defc0f4273e63b0c10876fafdb512",
-          "md5": "f3ef1ad2cdcfa1aaa70e75c182429e42"
+          "size": 1131220,
+          "sha512": "077fb8aa98eb07c0467d3cd4f5e4a21c653d307dc8a1447d5f5a484362af29b80e6eb77d80786b9d2f74ea36c271a4a0a12e069a92b517d5b27e473b6c2b12c2",
+          "sha256": "523a183bfb0fd9630de82ee4a871781de094e09d4d172381e5dd88ddc28c2a79",
+          "sha1": "5c66aaddac40119be8bf88e9c8c5357a88469c8b",
+          "md5": "af1b0cf0f831bd4186b64b263574abe7"
         }
       ]
     },
@@ -64,11 +64,11 @@
         {
           "name": "lumin-graphics-mc-fabric-26.1.2-1.1.0.jar",
           "url": "lumin-graphics-mc-fabric-26.1.2-1.1.0.jar",
-          "size": 1120571,
-          "sha512": "f8b636b620a8886febc5fdb9e9da85151f6f58d030871ff2360b4f0e026ea0d44f9dfbded273257d0641adf9e6822c9381250c3d6cfc142d9cb9a4cc745d0272",
-          "sha256": "eff0107abe3eb065bc9a785b25379c61a8ce95e5d9656ca574496ab36b97cfdb",
-          "sha1": "5e21b1a9c12defc0f4273e63b0c10876fafdb512",
-          "md5": "f3ef1ad2cdcfa1aaa70e75c182429e42"
+          "size": 1131220,
+          "sha512": "077fb8aa98eb07c0467d3cd4f5e4a21c653d307dc8a1447d5f5a484362af29b80e6eb77d80786b9d2f74ea36c271a4a0a12e069a92b517d5b27e473b6c2b12c2",
+          "sha256": "523a183bfb0fd9630de82ee4a871781de094e09d4d172381e5dd88ddc28c2a79",
+          "sha1": "5c66aaddac40119be8bf88e9c8c5357a88469c8b",
+          "md5": "af1b0cf0f831bd4186b64b263574abe7"
         }
       ]
     },
@@ -84,11 +84,11 @@
         {
           "name": "lumin-graphics-mc-fabric-26.1.2-1.1.0-sources.jar",
           "url": "lumin-graphics-mc-fabric-26.1.2-1.1.0-sources.jar",
-          "size": 61659,
-          "sha512": "68a0808683c34398bb4e4fdec55fbf37fc414da9703049fedda10ab0a5186b86f0e44c2c3df1c38e05ff4d3089993c5776c70b9aa527f7e39e3cc66d35e1e497",
-          "sha256": "de30395edcb04988e0f14c226c4bc6319a8ef51637b5ffc0666f52dd5d3ae3ca",
-          "sha1": "144376a5a3fe4ee4e1721b26c3a6241e0b7b0deb",
-          "md5": "2724f6ea1314ec92125815b771258555"
+          "size": 63295,
+          "sha512": "c77f21e54c260b82a8e097178e91bda4e23ddfd5e5616903076b61302b9ccd64356d3356092dc8ce3d8f9e80e7b96bc90dea1fd2ae2d1e30653bec48fa063bba",
+          "sha256": "b5fcc8f8101dcb80db129e891f99a066260066fb4567c9ec67f53b1500eb5cfc",
+          "sha1": "eb630811406b682474258096c761fadfedf154f2",
+          "md5": "0ec29a7a2df83caa2320448923163f2a"
         }
       ]
     }

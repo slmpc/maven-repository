@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics",
+    "module": "lumin-graphics-text",
+    "version": "1.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-render",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-stb"
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-text-1.2.0.jar",
+          "url": "lumin-graphics-text-1.2.0.jar",
+          "size": 121504,
+          "sha512": "656b1e784ed0527d211c529d1d15c1c32f464f1cb52c9ffa848014c0c166fa69471839738d38d140449a188948377038b6ac761f60d37c6b7a3f5d07186693eb",
+          "sha256": "ba80d8f34ac945489def233b696d859a6531f8e8d72d7dbd3ace4fec519cdef4",
+          "sha1": "2c30410911158de968fe15601c41a26edc5c4042",
+          "md5": "ec988aaf94d7989f6344ebd2a3175020"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-render",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-stb"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-stb",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-stb",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-text-1.2.0.jar",
+          "url": "lumin-graphics-text-1.2.0.jar",
+          "size": 121504,
+          "sha512": "656b1e784ed0527d211c529d1d15c1c32f464f1cb52c9ffa848014c0c166fa69471839738d38d140449a188948377038b6ac761f60d37c6b7a3f5d07186693eb",
+          "sha256": "ba80d8f34ac945489def233b696d859a6531f8e8d72d7dbd3ace4fec519cdef4",
+          "sha1": "2c30410911158de968fe15601c41a26edc5c4042",
+          "md5": "ec988aaf94d7989f6344ebd2a3175020"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-text-1.2.0-sources.jar",
+          "url": "lumin-graphics-text-1.2.0-sources.jar",
+          "size": 63157,
+          "sha512": "9e71918cfa18e836883d1ea2dad8974e47918227defb442536297690bfbbf9e5b9b288de2f4242446618294cff356a305cc5139fe199c3250b147343cb159bba",
+          "sha256": "ac750a483baa334b1f05d7c246c60db6c5c4d1bbae2450ac79c4d9f89eb65c46",
+          "sha1": "53f283cb3a4049967347d719f5fa64b369ef0bb8",
+          "md5": "dca7314a7c640e19d4abf8066c9bc58c"
+        }
+      ]
+    }
+  ]
+}

@@ -68,11 +68,11 @@
         {
           "name": "bridge-contract-1.1.0-sources.jar",
           "url": "bridge-contract-1.1.0-sources.jar",
-          "size": 21768,
-          "sha512": "87f2968feb1714eba37f513fc64445e232060493244cb0121a51a7f621656a70c75997da9c05788303bec502b0dd0ac8aaf76a6d1d9f48711627485d6f4edb6c",
-          "sha256": "be86fe0a907d5913e0d95ddb8dec6657803b72aa777aa3761778d20ab1ccc4d3",
-          "sha1": "b9484de8b0bf7f909cfde3a54ededf99bcffeeb5",
-          "md5": "c001713de9cb55ae1af1690144457827"
+          "size": 21847,
+          "sha512": "d0b084d493270b20e6a0215da72b0b0f79d081472fc7930ef10f277616e74fe20db1794a9eb968b84d1c9e107589d8b5a2f83c7e9a2dab4f61cf5e6af5581ab9",
+          "sha256": "9fd09c3c423f1db9d56a12a8a5605640a66d183c4375a80d4c288cb361df42a3",
+          "sha1": "dade6d6edea61c12cb8e0db0552411ebeaa25dca",
+          "md5": "d896c23b369b0d4426cb024ebf975cab"
         }
       ]
     }

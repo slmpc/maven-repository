@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>com.github.slmpc.prismrhi</groupId>
+  <artifactId>prism-rhi-backend-vulkan</artifactId>
+  <versioning>
+    <lastUpdated>20260805152810</lastUpdated>
+    <snapshot>
+      <timestamp>20260805.152810</timestamp>
+      <buildNumber>4</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>0.1.1-20260805.152810-4</value>
+        <updated>20260805152810</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>0.1.1-20260805.152810-4</value>
+        <updated>20260805152810</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>0.1.1-20260805.152810-4</value>
+        <updated>20260805152810</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>0.1.1-20260805.152810-4</value>
+        <updated>20260805152810</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>0.1.1-SNAPSHOT</version>
+</metadata>

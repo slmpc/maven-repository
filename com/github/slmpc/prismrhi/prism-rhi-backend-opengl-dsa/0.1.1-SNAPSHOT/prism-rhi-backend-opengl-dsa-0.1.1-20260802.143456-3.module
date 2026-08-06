@@ -1,0 +1,141 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-opengl-dsa",
+    "version": "0.1.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.1.1-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT.jar",
+          "size": 65835,
+          "sha512": "245e7c9d88fe45aef29dfa1b4869919ba3ec2076f8b2a703b837521c827fec154f929fb68f3a6969a833e3d2d3eb0c9342179199af6fec57b90b227587e9fd2b",
+          "sha256": "7d8146e4737c6fafd0729decc96659651bc0c72ae2d2eb294cedaad69662057a",
+          "sha1": "caad43ba828dc9fd69b2f444c00cfd218bd5fcff",
+          "md5": "4880aae5c3da1d1644972232f4cee291"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.1.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-opengl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT.jar",
+          "size": 65835,
+          "sha512": "245e7c9d88fe45aef29dfa1b4869919ba3ec2076f8b2a703b837521c827fec154f929fb68f3a6969a833e3d2d3eb0c9342179199af6fec57b90b227587e9fd2b",
+          "sha256": "7d8146e4737c6fafd0729decc96659651bc0c72ae2d2eb294cedaad69662057a",
+          "sha1": "caad43ba828dc9fd69b2f444c00cfd218bd5fcff",
+          "md5": "4880aae5c3da1d1644972232f4cee291"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT-sources.jar",
+          "url": "prism-rhi-backend-opengl-dsa-0.1.1-SNAPSHOT-sources.jar",
+          "size": 23096,
+          "sha512": "a4ed8b6078c1cc74f687a17a0e0e44f78d89131eeeccb7c0f3cd9323b802e6b7478d4f7b01bc6ee0ceeded572f278dd887fbfd380ff61f94fc76e6a488f9a879",
+          "sha256": "7ac1745c027347ed83122ef91eaf34d7019d2904756a149c65aaf2a35e2b196c",
+          "sha1": "91e58d496e3b6ae54a8a5efcf2dee232c685e9ce",
+          "md5": "ded830f2f56bfabeb3a866dc6a210233"
+        }
+      ]
+    }
+  ]
+}
