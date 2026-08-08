@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-opengl41",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl41-0.2.1.jar",
+          "url": "prism-rhi-backend-opengl41-0.2.1.jar",
+          "size": 65202,
+          "sha512": "1170a82854cd15faa3389e0b145b48fd1b811928de0319dd0bc49659da9ca15bd829bda59196bf0c074f8aa0141bba2f30c14c6c149f3b89690ba480763125f7",
+          "sha256": "237a358be665f8e12d081ce193ecf0654d09747b146c9fba5fe679310b1fc7b6",
+          "sha1": "2c1609d92353f528b49080ed10c103b63f5adfc4",
+          "md5": "ede45620700a0490a03bfa74804acb8c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-opengl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl41-0.2.1.jar",
+          "url": "prism-rhi-backend-opengl41-0.2.1.jar",
+          "size": 65202,
+          "sha512": "1170a82854cd15faa3389e0b145b48fd1b811928de0319dd0bc49659da9ca15bd829bda59196bf0c074f8aa0141bba2f30c14c6c149f3b89690ba480763125f7",
+          "sha256": "237a358be665f8e12d081ce193ecf0654d09747b146c9fba5fe679310b1fc7b6",
+          "sha1": "2c1609d92353f528b49080ed10c103b63f5adfc4",
+          "md5": "ede45620700a0490a03bfa74804acb8c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl41-0.2.1-sources.jar",
+          "url": "prism-rhi-backend-opengl41-0.2.1-sources.jar",
+          "size": 22795,
+          "sha512": "941d0a8f1c202f33555531259760c3dadbb4fdfa1c5b4026970d7708329af366fb5bf3d004c02dc12b9bbde41ef1fdfef9a52199e0ed3b6df8c37ba8c0dac80f",
+          "sha256": "db24e332c1d9dbf5f2da0e60d22d70e7f4e14e865a90297b9471dcb3824fa120",
+          "sha1": "1f8233203aecf9d03d38e1331030ab6106dbbb40",
+          "md5": "a0f21a969c0ec4b9497965202bbe62ae"
+        }
+      ]
+    }
+  ]
+}

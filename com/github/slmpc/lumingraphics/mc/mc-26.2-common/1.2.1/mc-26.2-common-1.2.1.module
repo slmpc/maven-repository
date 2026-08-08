@@ -1,0 +1,178 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics.mc",
+    "module": "mc-26.2-common",
+    "version": "1.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics.mc",
+          "module": "bridge-contract",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-bom",
+          "version": {
+            "requires": "1.2.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core"
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-render"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-text",
+          "version": {
+            "requires": "1.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mc-26.2-common-1.2.1.jar",
+          "url": "mc-26.2-common-1.2.1.jar",
+          "size": 67759,
+          "sha512": "ea30bf8ef9e162f7c74bee65667da6219e6e364a80abd037fb2120c8fa66e500362b8924965128a423026864fc1eeae337da98d3d2ba9a07aa0a557a09b2b757",
+          "sha256": "b6e184636249337fdcf928c27108e7fc17ab220965ce9f26f9d7a98f80c2fc4b",
+          "sha1": "10000257510cfccb4b131e4bf4efcaedec0c6b7f",
+          "md5": "5723fe9510d3e4b16ecf795707ef9945"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl41",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl46",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics.mc",
+          "module": "bridge-contract",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-bom",
+          "version": {
+            "requires": "1.2.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core"
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-render"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-backend-opengl-common",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-text",
+          "version": {
+            "requires": "1.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mc-26.2-common-1.2.1.jar",
+          "url": "mc-26.2-common-1.2.1.jar",
+          "size": 67759,
+          "sha512": "ea30bf8ef9e162f7c74bee65667da6219e6e364a80abd037fb2120c8fa66e500362b8924965128a423026864fc1eeae337da98d3d2ba9a07aa0a557a09b2b757",
+          "sha256": "b6e184636249337fdcf928c27108e7fc17ab220965ce9f26f9d7a98f80c2fc4b",
+          "sha1": "10000257510cfccb4b131e4bf4efcaedec0c6b7f",
+          "md5": "5723fe9510d3e4b16ecf795707ef9945"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mc-26.2-common-1.2.1-sources.jar",
+          "url": "mc-26.2-common-1.2.1-sources.jar",
+          "size": 27662,
+          "sha512": "964343852130e8b3c4ee1a197521be087797d9f2bb6b0e7b28d49fe87b97c5a21cb4dbc7de21f7879c5caa2823fb53a7da03eedb819b58b845bf3ada9eb75132",
+          "sha256": "57b6d7610c102886dcaf725a01a06a1b1758005fe96a6584c31cbcd978a301db",
+          "sha1": "2be999fa8edc817e69ae6534c202fe1b28492201",
+          "md5": "600fdc201e12d9380b67c93adea5f1c9"
+        }
+      ]
+    }
+  ]
+}
