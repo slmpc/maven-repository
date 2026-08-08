@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics.mc",
+    "module": "lumin-graphics-mc-neoforge-26.1.2",
+    "version": "1.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-mc-neoforge-26.1.2-1.2.2.jar",
+          "url": "lumin-graphics-mc-neoforge-26.1.2-1.2.2.jar",
+          "size": 1130076,
+          "sha512": "b11cd1afc0cc753f78afe4b1c220e64a004d00229cd00a7a2fb8fd732a403ca26bcb5b378f18d8ab65451f956a2e0b2503c7b8173089934d39b07c77d11be02a",
+          "sha256": "46b978b85704cf6f5489335c9a3badbfca27f6cb1da9e56f75f4151084e94377",
+          "sha1": "5b9f3362decad3060e24432da750d313e8c3ada6",
+          "md5": "555406aeb10c2006e719f7cf69c067a6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-mc-neoforge-26.1.2-1.2.2.jar",
+          "url": "lumin-graphics-mc-neoforge-26.1.2-1.2.2.jar",
+          "size": 1130076,
+          "sha512": "b11cd1afc0cc753f78afe4b1c220e64a004d00229cd00a7a2fb8fd732a403ca26bcb5b378f18d8ab65451f956a2e0b2503c7b8173089934d39b07c77d11be02a",
+          "sha256": "46b978b85704cf6f5489335c9a3badbfca27f6cb1da9e56f75f4151084e94377",
+          "sha1": "5b9f3362decad3060e24432da750d313e8c3ada6",
+          "md5": "555406aeb10c2006e719f7cf69c067a6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-mc-neoforge-26.1.2-1.2.2-sources.jar",
+          "url": "lumin-graphics-mc-neoforge-26.1.2-1.2.2-sources.jar",
+          "size": 2708,
+          "sha512": "cdb582bdfd66b26a5317a3bfdf19b91701940caae1045c98cdf8f0ad5b2d823e61e5cc9e698f1793b4a5f7e07155daf73d97b86dafd5ea2edb2d584f5fbfd7fd",
+          "sha256": "8d4ea786095a16fbcc28d68866079aa0b5c09259d13928edec63fb783634da1a",
+          "sha1": "ec9019365a1dedc37acbe7c036eaf3d8cbc6b855",
+          "md5": "1cf7fcccbf7a051a25686ee5b102a973"
+        }
+      ]
+    }
+  ]
+}

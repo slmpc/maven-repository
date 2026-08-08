@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-core",
+    "version": "0.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-core-0.2.2.jar",
+          "url": "prism-rhi-core-0.2.2.jar",
+          "size": 191325,
+          "sha512": "07a008832161edb481092fe51f275df0c31299927903f5a6e7732b327f8e695756fa473ce42de66ea066d4f3873e5e42907dc2c695618c0934fb2b02cbfd3e39",
+          "sha256": "fc90fe3ce7636c89011c8b841f085b695c194b257e6ac4ed5c50a33acfc1c6c3",
+          "sha1": "cf3dabdb5154b5ade060fdbc007bb1ecd63413e5",
+          "md5": "1e0ed4f06af9373aec422feff7859e9c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-core-0.2.2.jar",
+          "url": "prism-rhi-core-0.2.2.jar",
+          "size": 191325,
+          "sha512": "07a008832161edb481092fe51f275df0c31299927903f5a6e7732b327f8e695756fa473ce42de66ea066d4f3873e5e42907dc2c695618c0934fb2b02cbfd3e39",
+          "sha256": "fc90fe3ce7636c89011c8b841f085b695c194b257e6ac4ed5c50a33acfc1c6c3",
+          "sha1": "cf3dabdb5154b5ade060fdbc007bb1ecd63413e5",
+          "md5": "1e0ed4f06af9373aec422feff7859e9c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-core-0.2.2-sources.jar",
+          "url": "prism-rhi-core-0.2.2-sources.jar",
+          "size": 75863,
+          "sha512": "8b723d0f7eda4ea1d2984234e999753a54380870d3a8b482cf9fab73278c11415902184ee00cc6606c703707ecb3fcd8cd6bda09948ede1617621397b5a3649c",
+          "sha256": "748438dd0480e29f3e24eb45f22c00a5e7cca50c65030fbe04f7ead571796aee",
+          "sha1": "b1eba8ab128b352cc1b4a74fa9a2821ade6fcda4",
+          "md5": "20d5095df7c403e38ee770246fe00df3"
+        }
+      ]
+    }
+  ]
+}

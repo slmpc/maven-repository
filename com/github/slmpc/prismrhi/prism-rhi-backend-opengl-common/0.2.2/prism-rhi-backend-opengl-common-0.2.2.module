@@ -1,0 +1,150 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-opengl-common",
+    "version": "0.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl"
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-common-0.2.2.jar",
+          "url": "prism-rhi-backend-opengl-common-0.2.2.jar",
+          "size": 15301,
+          "sha512": "869918984b78b6eaff3d6cb0cc86cd7346fcc299d0d558f7a657e3d3ccecd001713bdb3071261a2f31fbf84e01e4a9f9b9c28641a114d998defda323c32e3a08",
+          "sha256": "7eca430c1ed7eda97cd7540ac56e3328dc871ae1628d6a7d34578ff876dae28b",
+          "sha1": "aed0bfc6b9f5c532c10a57aaecee24e3827e98f1",
+          "md5": "d9db4fd0ff97adcf91ed4e9072557eb4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-opengl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-common-0.2.2.jar",
+          "url": "prism-rhi-backend-opengl-common-0.2.2.jar",
+          "size": 15301,
+          "sha512": "869918984b78b6eaff3d6cb0cc86cd7346fcc299d0d558f7a657e3d3ccecd001713bdb3071261a2f31fbf84e01e4a9f9b9c28641a114d998defda323c32e3a08",
+          "sha256": "7eca430c1ed7eda97cd7540ac56e3328dc871ae1628d6a7d34578ff876dae28b",
+          "sha1": "aed0bfc6b9f5c532c10a57aaecee24e3827e98f1",
+          "md5": "d9db4fd0ff97adcf91ed4e9072557eb4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-opengl-common-0.2.2-sources.jar",
+          "url": "prism-rhi-backend-opengl-common-0.2.2-sources.jar",
+          "size": 7891,
+          "sha512": "c4fe650de86ffecfa82ae8236419636b7a8ea46c36a54a94b7567e1783c68c93dd25cb4e0fecc8f8bb268a5d13a39abc43b4d63fa75761dd7db26587f4a50db1",
+          "sha256": "a59a7d52ec980461576b58439f94d2fed020ed8883793c56d236cc42e77f5919",
+          "sha1": "bacdf27a553f6f1c6a30d2639b7841069dd60cae",
+          "md5": "6352fb30d1502f2d57fd38c1c415f264"
+        }
+      ]
+    }
+  ]
+}

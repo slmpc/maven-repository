@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-shaderc",
+    "version": "0.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-shaderc-0.2.2.jar",
+          "url": "prism-rhi-shaderc-0.2.2.jar",
+          "size": 4574,
+          "sha512": "6bc48f2b903ae7625ba7341ea9984e2fea43675d4072d7ea1c27160eb5aa6942bc2d27edac549866a8fd8d6b60839963db6a305530b71fa1311594106c7c98d2",
+          "sha256": "f9c99f2413bef2ed13ba6885b1c7cded7f9c0c191568ff0462a1ef43b80c1aec",
+          "sha1": "1b6db3c2b27b6f66f64a685a34d8197a3feb5c21",
+          "md5": "748016250f025a75de2559d5c2c0de8d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-shaderc"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-shaderc",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-shaderc",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-shaderc-0.2.2.jar",
+          "url": "prism-rhi-shaderc-0.2.2.jar",
+          "size": 4574,
+          "sha512": "6bc48f2b903ae7625ba7341ea9984e2fea43675d4072d7ea1c27160eb5aa6942bc2d27edac549866a8fd8d6b60839963db6a305530b71fa1311594106c7c98d2",
+          "sha256": "f9c99f2413bef2ed13ba6885b1c7cded7f9c0c191568ff0462a1ef43b80c1aec",
+          "sha1": "1b6db3c2b27b6f66f64a685a34d8197a3feb5c21",
+          "md5": "748016250f025a75de2559d5c2c0de8d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-shaderc-0.2.2-sources.jar",
+          "url": "prism-rhi-shaderc-0.2.2-sources.jar",
+          "size": 2306,
+          "sha512": "1a98a0b91413bb51a7925d20c33d46c2f79a4021d4bfb392a2d08656ee498848a13ae935af27ece8cb362784452d03461f9cf836a05053ebee720ba972f03e60",
+          "sha256": "3cedebd203f8c236780fe139c4010b1ed9215f42cbf7f0bb6888681c077b8ec6",
+          "sha1": "43955227e12a0edddf62d12c7c7104837c45d33c",
+          "md5": "e9072ad5240a910fe7223cb2bce53c5c"
+        }
+      ]
+    }
+  ]
+}

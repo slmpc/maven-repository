@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.prismrhi",
+    "module": "prism-rhi-backend-vulkan",
+    "version": "0.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.2.2.jar",
+          "url": "prism-rhi-backend-vulkan-0.2.2.jar",
+          "size": 98461,
+          "sha512": "9f8a93ee7a6e731eea026421430b8bb7a9e20b3e9bff76c22e678ebba2617c0bf8ed2c08748ddfe4ede66fc673280952b6f95fbff41634e2770494523aac88a3",
+          "sha256": "6752d6e4b541033b3c23d60bfacff9cfde6c7b684c50d3e390a77fad27171f1c",
+          "sha1": "750b69cf35176171f084d95c536dcf949bfa06c2",
+          "md5": "6bf4c03fb6e72b5414c3951d6e7fc518"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-bom",
+          "version": {
+            "requires": "3.4.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vulkan"
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vma"
+        },
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-vma",
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-vma",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.2.2.jar",
+          "url": "prism-rhi-backend-vulkan-0.2.2.jar",
+          "size": 98461,
+          "sha512": "9f8a93ee7a6e731eea026421430b8bb7a9e20b3e9bff76c22e678ebba2617c0bf8ed2c08748ddfe4ede66fc673280952b6f95fbff41634e2770494523aac88a3",
+          "sha256": "6752d6e4b541033b3c23d60bfacff9cfde6c7b684c50d3e390a77fad27171f1c",
+          "sha1": "750b69cf35176171f084d95c536dcf949bfa06c2",
+          "md5": "6bf4c03fb6e72b5414c3951d6e7fc518"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "prism-rhi-backend-vulkan-0.2.2-sources.jar",
+          "url": "prism-rhi-backend-vulkan-0.2.2-sources.jar",
+          "size": 35162,
+          "sha512": "11f00dab942b424362b6f08690a7a6f02c0d2688171cd1b747edcf9c9da7938de6ad1bc0a5f82a23f6264fe775baf321af2408b6d8677a56277c6ddda6de6a51",
+          "sha256": "7fbd487c831dbffc649a1b065e5893ff00cd8320d51b10a8760288edd2841978",
+          "sha1": "5ae5f76ac28998b8cd32d5c305ee65b084c6f295",
+          "md5": "365967818da7065b4f3ac512023845f6"
+        }
+      ]
+    }
+  ]
+}
