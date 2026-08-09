@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics.mc",
+    "module": "lumin-graphics-mc-fabric-26.2",
+    "version": "1.2.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-mc-fabric-26.2-1.2.5.jar",
+          "url": "lumin-graphics-mc-fabric-26.2-1.2.5.jar",
+          "size": 1067151,
+          "sha512": "8729d721918992169eaf4bd3491befa7d92dc146b36a3b6d77b6fcbeb7b5ca7442675135625d1d47a9c6bb498478d6f3a6dc63e8c4941b3bf0d9f18a2b5faa73",
+          "sha256": "7e8b26fbbfdc9d22250b567df463f4ef1f61b05d7b62ecbc3b7fff41490678a3",
+          "sha1": "22982179e326d59785a8626d650734d25bf7a60c",
+          "md5": "65c6358353f8dc3b075432d0507cde81"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.3"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.156.0+26.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-mc-fabric-26.2-1.2.5.jar",
+          "url": "lumin-graphics-mc-fabric-26.2-1.2.5.jar",
+          "size": 1067151,
+          "sha512": "8729d721918992169eaf4bd3491befa7d92dc146b36a3b6d77b6fcbeb7b5ca7442675135625d1d47a9c6bb498478d6f3a6dc63e8c4941b3bf0d9f18a2b5faa73",
+          "sha256": "7e8b26fbbfdc9d22250b567df463f4ef1f61b05d7b62ecbc3b7fff41490678a3",
+          "sha1": "22982179e326d59785a8626d650734d25bf7a60c",
+          "md5": "65c6358353f8dc3b075432d0507cde81"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-mc-fabric-26.2-1.2.5-sources.jar",
+          "url": "lumin-graphics-mc-fabric-26.2-1.2.5-sources.jar",
+          "size": 29670,
+          "sha512": "3a8562af1c41f3118d1fbbcd9fba44063136845d5f669c65e6d28123aff0ffa26e2236af6f525d4e51905c0d2ad62f6ed4e3b2a3ee9eef9a76f2cc19f8a38212",
+          "sha256": "25cc8db0d947fd0d86f947816db3ff2cca9aa66433b0674c7b506dc03d8c32cb",
+          "sha1": "87db5ad0ddcd99c1fddf2fc80afd7cc60ba73f6b",
+          "md5": "8a104efd7edf5385f207973d489eef15"
+        }
+      ]
+    }
+  ]
+}

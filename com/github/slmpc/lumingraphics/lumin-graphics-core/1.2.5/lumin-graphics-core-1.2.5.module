@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.slmpc.lumingraphics",
+    "module": "lumin-graphics-core",
+    "version": "1.2.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-core-1.2.5.jar",
+          "url": "lumin-graphics-core-1.2.5.jar",
+          "size": 45662,
+          "sha512": "4d04b1baf791573bfd3f88e08950555d5ce3004087664bfe90c061754112d6bfe848b4ea6ec3f45d07efed3e66ff1a5ae66cdc3f974865cc74e50da0353c2ae8",
+          "sha256": "b0293792aff5d559ac95650818489db0e689c66392663e532ef2bdf11d71be26",
+          "sha1": "89efcb0901480c16d077498082db1f80424c2bda",
+          "md5": "1507dab56cb3cf282c26143c676a0b3a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.prismrhi",
+          "module": "prism-rhi-core",
+          "version": {
+            "requires": "0.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-core-1.2.5.jar",
+          "url": "lumin-graphics-core-1.2.5.jar",
+          "size": 45662,
+          "sha512": "4d04b1baf791573bfd3f88e08950555d5ce3004087664bfe90c061754112d6bfe848b4ea6ec3f45d07efed3e66ff1a5ae66cdc3f974865cc74e50da0353c2ae8",
+          "sha256": "b0293792aff5d559ac95650818489db0e689c66392663e532ef2bdf11d71be26",
+          "sha1": "89efcb0901480c16d077498082db1f80424c2bda",
+          "md5": "1507dab56cb3cf282c26143c676a0b3a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumin-graphics-core-1.2.5-sources.jar",
+          "url": "lumin-graphics-core-1.2.5-sources.jar",
+          "size": 25418,
+          "sha512": "9730d8c400ae696d53c6163d148350b0541bd9ffc49582f1cbe797b77a45bf97d1032dc1d5bc33d6085adc2a566d50605384da17bcd49c2ab9a6bca6e76ff311",
+          "sha256": "f394a6dcc05f520b2bb994bfe613861b851be48d99616e6ef0ee1c07732a9786",
+          "sha1": "52c8ac97a8bd5807ec303c5939acbaa5aa5fa59a",
+          "md5": "0dc477bce796e64e290e6989b7b478bf"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core",
+          "version": {
+            "requires": "1.2.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-core-1.2.5-test-fixtures.jar",
+          "url": "lumin-graphics-core-1.2.5-test-fixtures.jar",
+          "size": 12748,
+          "sha512": "0b899ecf3f69a4ae76356cb75c8633f9782071c871bbae7897ce8ea830dec066960be77b42df5ec44bd46ed0f0015c3fa387508e3436f01eba09e2222d355b18",
+          "sha256": "5484c507cac5783b4defc5fed485cfdee70c0986114e7585ea73704a2e62bc7a",
+          "sha1": "2c58795b6aa649ae2383038cb09abd7f8d88193b",
+          "md5": "46a972d35c50ff979d7e37a55adec89f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "name": "lumin-graphics-core-test-fixtures",
+          "version": "1.2.5"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "module": "lumin-graphics-core",
+          "version": {
+            "requires": "1.2.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumin-graphics-core-1.2.5-test-fixtures.jar",
+          "url": "lumin-graphics-core-1.2.5-test-fixtures.jar",
+          "size": 12748,
+          "sha512": "0b899ecf3f69a4ae76356cb75c8633f9782071c871bbae7897ce8ea830dec066960be77b42df5ec44bd46ed0f0015c3fa387508e3436f01eba09e2222d355b18",
+          "sha256": "5484c507cac5783b4defc5fed485cfdee70c0986114e7585ea73704a2e62bc7a",
+          "sha1": "2c58795b6aa649ae2383038cb09abd7f8d88193b",
+          "md5": "46a972d35c50ff979d7e37a55adec89f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.github.slmpc.lumingraphics",
+          "name": "lumin-graphics-core-test-fixtures",
+          "version": "1.2.5"
+        }
+      ]
+    }
+  ]
+}
