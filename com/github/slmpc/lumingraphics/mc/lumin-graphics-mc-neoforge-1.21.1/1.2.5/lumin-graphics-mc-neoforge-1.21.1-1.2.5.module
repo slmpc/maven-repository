@@ -27,11 +27,11 @@
         {
           "name": "lumin-graphics-mc-neoforge-1.21.1-1.2.5.jar",
           "url": "lumin-graphics-mc-neoforge-1.21.1-1.2.5.jar",
-          "size": 1039174,
-          "sha512": "b2d8bcc49c9b1686118da1db02ab2ca299f6c6662953abc93d6493fc9d63c09df5d1c1c008058a37b4fb722d1fd6115c5452046a4c12ca30ba6d7945a8d0ae60",
-          "sha256": "9595768c270027a0793317455feaba7eb254cb4de4474ce60f10a161e74bc729",
-          "sha1": "a3cae11ad09228b3cc2f1791fde32bbbf2202d48",
-          "md5": "39dc10b7754153582248b815b25f0c8e"
+          "size": 1039173,
+          "sha512": "043e720ede0c7b97c39fc01942fe6f5aad50b96d8b841c66f3144237859463923d1703b840db44e69a57bcfbeae5698a56a740583dbd41b3bafcf1c5a99a4624",
+          "sha256": "b0aa13f775a918576b03109f3bbcb694ec0e60c302102c32483876c23e12e650",
+          "sha1": "e9b2db062db645cc088d9ed30fb673f64dff1c08",
+          "md5": "9ea7a32c68750e2a772f06d180760fef"
         }
       ]
     },
@@ -48,11 +48,11 @@
         {
           "name": "lumin-graphics-mc-neoforge-1.21.1-1.2.5.jar",
           "url": "lumin-graphics-mc-neoforge-1.21.1-1.2.5.jar",
-          "size": 1039174,
-          "sha512": "b2d8bcc49c9b1686118da1db02ab2ca299f6c6662953abc93d6493fc9d63c09df5d1c1c008058a37b4fb722d1fd6115c5452046a4c12ca30ba6d7945a8d0ae60",
-          "sha256": "9595768c270027a0793317455feaba7eb254cb4de4474ce60f10a161e74bc729",
-          "sha1": "a3cae11ad09228b3cc2f1791fde32bbbf2202d48",
-          "md5": "39dc10b7754153582248b815b25f0c8e"
+          "size": 1039173,
+          "sha512": "043e720ede0c7b97c39fc01942fe6f5aad50b96d8b841c66f3144237859463923d1703b840db44e69a57bcfbeae5698a56a740583dbd41b3bafcf1c5a99a4624",
+          "sha256": "b0aa13f775a918576b03109f3bbcb694ec0e60c302102c32483876c23e12e650",
+          "sha1": "e9b2db062db645cc088d9ed30fb673f64dff1c08",
+          "md5": "9ea7a32c68750e2a772f06d180760fef"
         }
       ]
     },
@@ -68,11 +68,11 @@
         {
           "name": "lumin-graphics-mc-neoforge-1.21.1-1.2.5-sources.jar",
           "url": "lumin-graphics-mc-neoforge-1.21.1-1.2.5-sources.jar",
-          "size": 17634,
-          "sha512": "cf76e1f43107ac251c08a8c8c55749d4ded32505a264ddecccd91e5a96a5befae0f742a40a067214766743a211124eeb8a5f7e73e116706b5f9d189a9a61b642",
-          "sha256": "dbd919f2da0f730813a7c83d7a855ea9c5c290f916edf76f56c23fa8fd072553",
-          "sha1": "a9994efba6865f65049c47bb3120980b7216c854",
-          "md5": "37ef14b8ed5142ac7785b69a60659380"
+          "size": 17633,
+          "sha512": "9e2dc34de1aa9f3cf01ced96f11fa0b9a1d3b8d896cc24898f04231c2bea01341f88d704ab3f08525305464e2883a686747329938f342895ae9e4d48a432679d",
+          "sha256": "b04b19e3029ce316c5d4b8f5c8392f2fec6fcce96738f3171fe702b01ccc99be",
+          "sha1": "1608fd8537f77c1486f35f720f330ff595335d39",
+          "md5": "ec22ce9b088922f2dbc7a8eee7dfdb1a"
         }
       ]
     }
