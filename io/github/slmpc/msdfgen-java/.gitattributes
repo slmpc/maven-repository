@@ -1,0 +1,2 @@
+# Preserve the bytes matched by the published Maven checksums.
+* -text whitespace=cr-at-eol

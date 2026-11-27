@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.slmpc",
+    "module": "msdfgen-java",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "msdfgen-java-0.1.0.jar",
+          "url": "msdfgen-java-0.1.0.jar",
+          "size": 35826,
+          "sha512": "225797d44524dba22c7f9e5e9984f2e44322b38d7c93c6f694dcb87c5da5cdfe0b9d05f0662efca680b977daf8f0d4db036ea4ad2b36656009baca4c2dfac27a",
+          "sha256": "a90b9fce8eb0a098af13166856428ecfbdb7754ac8f39845b78c5170e254ee3c",
+          "sha1": "e2fb3e8328805b9963bd89a44373f2535c06135a",
+          "md5": "6d6c0855d9fc3aca35cdb5fc09e1fe86"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "msdfgen-java-0.1.0.jar",
+          "url": "msdfgen-java-0.1.0.jar",
+          "size": 35826,
+          "sha512": "225797d44524dba22c7f9e5e9984f2e44322b38d7c93c6f694dcb87c5da5cdfe0b9d05f0662efca680b977daf8f0d4db036ea4ad2b36656009baca4c2dfac27a",
+          "sha256": "a90b9fce8eb0a098af13166856428ecfbdb7754ac8f39845b78c5170e254ee3c",
+          "sha1": "e2fb3e8328805b9963bd89a44373f2535c06135a",
+          "md5": "6d6c0855d9fc3aca35cdb5fc09e1fe86"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "msdfgen-java-0.1.0-sources.jar",
+          "url": "msdfgen-java-0.1.0-sources.jar",
+          "size": 16204,
+          "sha512": "1b9051e8143c312856d42c86a5202b55d099f09fbe8d7ca79417e0c5701b2d0916333fb39451cf3f1d6491f2eafef4df898c5b4453584efc4b6923f137244810",
+          "sha256": "2bc4ec8fc1fd51b9cbdf620bde83b4e4e91127846441ab9d607e36e5267576bb",
+          "sha1": "941fabd6f4e1d94cf4a9186f8e66e44a551f30d1",
+          "md5": "b5036ab7a358c3b19318f7544a533790"
+        }
+      ]
+    }
+  ]
+}
